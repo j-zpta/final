@@ -1,0 +1,6 @@
+[submodule "fronted"]
+	path = fronted
+	url = https://github.com/j-zpta/fronted.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/j-zpta/backend.git
